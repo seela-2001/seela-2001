@@ -1,6 +1,6 @@
-<h1 align="center">Hi 👋, I'm Sohila Mustafa</h1>
+# Hi 👋, I'm Sohila Mustafa
 
-<h3 align="center">🐍 Backend Developer | ☁️ DevOps Enthusiast | ⚙️ Automation Builder</h3>
+### ☁️ DevOps Engineer | AWS & Cloud Infrastructure | Kubernetes | CI/CD Automation
 
 <p align="center">
   <a href="https://github.com/seela-2001">
@@ -15,163 +15,227 @@
 
 ## 🚀 About Me
 
-I'm a Backend Developer specializing in **Python** and **Django**, with a strong interest in DevOps, cloud infrastructure, automation, and scalable systems.
+I'm a **DevOps Engineer** passionate about building, automating, and managing cloud-native infrastructure.
 
-I enjoy building applications from the backend all the way to deployment — designing APIs, working with databases, containerizing services, automating CI/CD pipelines, and running applications on Kubernetes.
+I have hands-on experience working with AWS, Kubernetes, Terraform, Docker, CI/CD pipelines, and GitOps workflows. I enjoy taking applications from development to production by automating infrastructure provisioning, deployments, monitoring, and operational workflows.
 
-- 🔭 Currently building and improving backend + DevOps projects
-- 🐍 Mainly working with Python, Django & REST APIs
-- ☁️ Exploring AWS, Kubernetes, Terraform & cloud infrastructure
-- 🐳 Containerizing applications with Docker
-- ⚙️ Building automated workflows with n8n
-- 📊 Interested in observability, monitoring & reliable systems
-- 🤖 Exploring how AI and automation can improve backend workflows
-- 🌱 Currently deepening my knowledge of Linux, Kubernetes & cloud engineering
-- 💡 I enjoy turning *"it works on my machine"* into *"it works in production"*
+My background in Python backend development and AI automation helps me understand applications beyond infrastructure — from application architecture to deployment and reliability.
+
+- ☁️ Building and managing cloud infrastructure on AWS.
+- ☸️ Deploying and managing Kubernetes workloads on Amazon EKS.
+- 🏗️ Provisioning infrastructure using Terraform and Infrastructure as Code.
+- 🚀 Building CI/CD pipelines using GitHub Actions.
+- 🔄 Implementing GitOps workflows with Argo CD.
+- 🐳 Containerizing applications using Docker.
+- 📊 Implementing monitoring and logging with Prometheus, Grafana, and Loki.
+- 🐧 Practicing Linux system administration with RHEL and Ubuntu.
+- ⚙️ Automating operational workflows using Python, Bash, n8n, and Ansible.
+- 🎯 Currently preparing for CKA and RHCSA certifications.
+
+💡 **My goal:** Build reliable, scalable, and automated systems that are ready for real-world production environments.
 
 ---
 
 ## 🛠️ Tech Stack
+
+### ☁️ Cloud & Infrastructure as Code
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="45" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="45" alt="Terraform" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="45" alt="Ansible" />
+</p>
+
+AWS · EC2 · EKS · VPC · IAM · NAT Gateway · Terraform · Ansible
+
+### ☸️ Containers & Orchestration
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="45" alt="Kubernetes" />
+</p>
+
+Docker · Kubernetes · Amazon EKS · Helm · Argo CD · GitOps
+
+### 🚀 CI/CD & Automation
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="45" alt="GitHub Actions" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="45" alt="Jenkins" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="45" alt="Bash" />
+</p>
+
+GitHub Actions · Jenkins · CI/CD · Git · Python · Bash · n8n · Make.com
+
+### 📊 Monitoring & Observability
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="45" alt="Prometheus" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="45" alt="Grafana" />
+</p>
+
+Prometheus · Grafana · Loki · Promtail · Observability · Logging
+
+### 🐧 Linux & System Administration
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="45" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" height="45" alt="Red Hat" />
+</p>
+
+Linux · RHEL · Ubuntu · systemd · SELinux · firewalld · LVM · Podman
 
 ### 💻 Backend Development
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="Python" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="45" alt="Django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="45" alt="Go" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" />
 </p>
 
-Python · Django · Django REST Framework · REST APIs · JWT · PostgreSQL · SQL · Background Tasks
-
-### ☁️ DevOps & Cloud
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="45" alt="Kubernetes" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="45" alt="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="45" alt="Terraform" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="45" alt="Jenkins" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="45" alt="GitHub Actions" />
-</p>
-
-AWS · Docker · Kubernetes · Terraform · Helm · Argo CD · Jenkins · GitHub Actions · Linux
-
-### 📊 Monitoring & Automation
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="45" alt="Prometheus" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="45" alt="Grafana" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="45" alt="Redis" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub" />
-</p>
-
-Prometheus · Grafana · Redis · n8n · Git · GitHub · CI/CD · Observability
+Python · Django · REST APIs · PostgreSQL · MySQL
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🌡️ ThermoRoute — Intelligent Route Risk Analysis
+### 🌡️ ThermoDispatch — Cloud-Native Route Planning Platform
 
-A full-stack application that analyzes routes based on environmental and temperature-related risks.
+**AWS EKS | Terraform | Kubernetes | Docker | GitHub Actions | Argo CD**
 
-**Built with:** Django · PostgreSQL · React · Docker · Kubernetes · AWS EKS · Terraform · Helm · Argo CD · AI
+A cloud-native application combining route planning, environmental risk analysis, and AI-powered explanations.
 
-- 🗺️ Route analysis using OSRM
-- 🤖 AI-powered route explanations
-- 🌡️ Environmental risk assessment
-- 🐳 Dockerized backend and frontend
-- ☸️ Deployed on AWS EKS
-- 🚀 Automated deployment with Argo CD
-- 🏗️ Infrastructure provisioned with Terraform
+**Infrastructure & DevOps Highlights:**
 
-### ☁️ CloudBite — Production-Style DevOps Deployment
+- 🏗️ Provisioned AWS infrastructure and EKS using Terraform.
+- 🌐 Designed VPC networking with public and private subnets.
+- 🐳 Containerized frontend and backend applications.
+- 🚀 Built automated CI/CD pipelines using GitHub Actions.
+- 🔄 Implemented GitOps deployments using Argo CD.
+- 📦 Automated image updates with Argo CD Image Updater.
+- ☸️ Managed Kubernetes workloads using Helm, HPA, Secrets, and ALB Ingress.
+- 📊 Integrated Prometheus and Grafana monitoring.
 
-A containerized food-delivery application used to practice a complete DevOps workflow.
+🔗 [GitHub Repository](https://github.com/seela-2001/thermo-dispatch)
 
-**Built with:** React · Node.js · MongoDB · Docker · Kubernetes · Helm · Argo CD · AWS
+---
 
-- 🐳 Multi-container Docker architecture
-- ☸️ Kubernetes deployment
-- 📦 Helm-based application management
-- 🚀 GitOps deployment with Argo CD
-- 📈 Monitoring and observability
-- 🔐 Kubernetes secrets and security practices
+### ☁️ CloudBite — Cloud-Native Food Delivery Platform
+
+**AWS EKS | Terraform | Docker | Kubernetes | Helm | Argo CD**
+
+A production-style food delivery application deployed on AWS EKS using modern DevOps practices.
+
+- 🏗️ Provisioned multi-AZ AWS infrastructure using Terraform.
+- 🌐 Configured VPC, public/private subnets, NAT Gateway, and IAM roles.
+- 🐳 Containerized application services with Docker.
+- ☸️ Deployed workloads on Kubernetes using Helm.
+- 🚀 Automated deployments using GitHub Actions.
+- 🔄 Implemented GitOps with Argo CD and automated image updates.
+- 📊 Built a monitoring and centralized logging stack using Prometheus, Grafana, Loki, and Promtail.
+
+🔗 [GitHub Repository](https://github.com/seela-2001/cloudBite)
+
+---
 
 ### 🔐 Kubernetes Security Lab
 
-A hands-on Kubernetes security project focused on applying real-world cluster security concepts.
+**Kubernetes | RBAC | Network Policies | Security Contexts | Storage**
 
-**Topics covered:** RBAC · Certificates · Network Policies · Security Contexts · Service Accounts · Storage · Private Registry
+A hands-on Kubernetes lab focused on implementing and troubleshooting cluster security concepts.
 
-- 🔑 Kubernetes authentication and authorization
-- 👤 User certificates and kubeconfig contexts
-- 🛡️ Role-Based Access Control
-- 🌐 NetworkPolicy-based service isolation
-- 🔒 Security contexts
-- 💾 Persistent storage
-- 🧪 Hands-on security testing and troubleshooting
+- 🔑 Configured Kubernetes authentication using certificates and kubeconfig.
+- 👤 Implemented Role-Based Access Control (RBAC).
+- 🛡️ Applied NetworkPolicies for workload isolation.
+- 🔒 Configured Security Contexts and Service Accounts.
+- 💾 Worked with Persistent Volumes and Persistent Volume Claims.
+- 🧪 Tested permissions and Kubernetes security configurations.
+
+🔗 [GitHub Repository](https://github.com/seela-2001/k8s-security-app)
 
 ---
 
-## 🧠 What I'm Currently Learning
+### ⚙️ E-Commerce — Automated AWS Deployment
+
+**AWS EC2 | Terraform | Ansible | Docker Compose | GitHub Actions**
+
+An automated deployment workflow for a containerized MERN application.
+
+- 🏗️ Provisioned AWS infrastructure using Terraform.
+- ⚙️ Configured EC2 instances using Ansible.
+- 🐳 Deployed frontend, backend, and database using Docker Compose.
+- 🚀 Automated infrastructure provisioning and application deployment with GitHub Actions.
+- 🔐 Managed deployment secrets through GitHub Secrets.
+
+🔗 [GitHub Repository](https://github.com/seela-2001/ecommerce-aws-deployment)
+
+---
+
+## 💼 Professional Experience
+
+### DevOps & AI Automation Developer — Scalvo.ai
+*March 2025 – January 2026*
+
+- Containerized applications and automation workloads using Docker.
+- Built and maintained CI/CD pipelines for automated testing and builds.
+- Designed automation workflows using Python, n8n, Make.com, and REST APIs.
+- Automated media-buying workflows, reducing workflow completion time by 90%.
+- Reduced manual operational effort by 95%.
+
+---
+
+## 📚 Training & Certifications
+
+- **CKA Preparation (2026):** Kubernetes security, networking, storage, and cluster administration.
+- **RHCSA Preparation (2026):** RHEL administration, systemd, SELinux, storage, networking, and Podman.
+- **DEPI – DevOps Track (June 2025 – December 2025):** Linux, Docker, Kubernetes, Terraform, CI/CD, Prometheus, and Grafana.
+- **RHCSA Linux Administration Lab (2026):** Hands-on RHEL system administration.
+
+---
+
+## 🧠 Currently Learning
 
 ```text
-Linux & System Administration
-        ↓
-Kubernetes & CKA
-        ↓
-AWS & Cloud Infrastructure
-        ↓
-Terraform & Infrastructure as Code
-        ↓
-CI/CD & GitOps
-        ↓
-Observability & Reliability
-        ↓
-Production-ready Backend Systems
+Linux & RHEL System Administration
+              ↓
+       Kubernetes & CKA
+              ↓
+      AWS Cloud Engineering
+              ↓
+   Terraform & Infrastructure as Code
+              ↓
+       CI/CD & GitOps
+              ↓
+    Monitoring & Observability
+              ↓
+     Production Reliability
 ```
 
-I'm especially interested in understanding how applications behave in production, not just how to build them.
-
----
-
-## 🏆 A Project I'm Proud Of
-
-### 🌡️ ThermoRoute — Intelligent Route Risk Analysis
-
-Designed and deployed a full-stack application that analyzes routes based on environmental and temperature-related risks.
-
-**Django → PostgreSQL → React → Docker → AWS EKS → Terraform → Kubernetes → Helm → Argo CD → AI**
-
-The project brought together backend development, cloud infrastructure, containerization, Kubernetes, Infrastructure as Code, GitOps, and AI into one production-style system.
-
-I'm particularly proud of building it end-to-end — from developing the backend and route analysis logic to provisioning the AWS infrastructure and deploying the application on Kubernetes.
+I'm focused on strengthening my practical understanding of cloud infrastructure, Kubernetes administration, Linux, and production troubleshooting.
 
 ---
 
 ## 💭 My Engineering Philosophy
 
-> **Build it. Break it. Understand it. Automate it.**
+> **Build it. Break it. Troubleshoot it. Automate it.**
 
-I learn best by building real systems, intentionally breaking them, troubleshooting the failure, and then automating the solution.
+I believe the best way to learn DevOps is by building real infrastructure, understanding failures, solving problems, and continuously improving automation and reliability.
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=seela-2001&show_icons=true&theme=transparent&hide_border=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seela-2001&layout=compact&theme=transparent&hide_border=true" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=seela-2001&show_icons=true&theme=transparent&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seela-2001&layout=compact&theme=transparent&hide_border=true" height="170" alt="Top Languages" />
 </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in backend engineering, DevOps, cloud infrastructure, automation, and interesting technical problems.
+I'm open to opportunities and collaborations in DevOps Engineering, Cloud Infrastructure, Kubernetes, CI/CD, and Automation.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sohila-mustafa/">LinkedIn</a> •
@@ -179,4 +243,6 @@ I'm always interested in backend engineering, DevOps, cloud infrastructure, auto
   <a href="https://my-portfolio-seela.vercel.app/">Portfolio</a>
 </p>
 
-<p align="center"><i>Thanks for stopping by! ⭐ Feel free to explore my repositories.</i></p>
+<p align="center">
+  <i>Thanks for visiting my profile! ⭐ Feel free to explore my projects.</i>
+</p>
