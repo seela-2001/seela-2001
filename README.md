@@ -240,7 +240,7 @@ I'm open to opportunities and collaborations in DevOps Engineering, Cloud Infras
 <p align="center">
   <a href="https://www.linkedin.com/in/sohila-mustafa/">LinkedIn</a> •
   <a href="https://github.com/seela-2001">GitHub</a> •
-  <a href="(https://seela-2001.github.io/my-new-portfolio/)">Portfolio</a>
+  <a href="https://seela-2001.github.io/my-new-portfolio/">Portfolio</a>
 </p>
 
 <p align="center">
